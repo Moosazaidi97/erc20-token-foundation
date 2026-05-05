@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ERC-20 Token</title>
+</head>
+<body>
+
+  <h1>ERC-20 Token Dashboard</h1>
+
+  <p>Total Supply: <span id="supply"></span></p>
+  <p>Your Balance: <span id="balance"></span></p>
+
+  <h3>Mint</h3>
+  <input type="number" id="mintInput">
+  <button onclick="mint()">Mint</button>
+
+  <h3>Burn</h3>
+  <input type="number" id="burnInput">
+  <button onclick="burn()">Burn</button>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
